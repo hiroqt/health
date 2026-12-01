@@ -242,6 +242,19 @@ const QUESTIONS: Question[] = [
     ],
   },
   {
+    id: "weight_goal",
+    type: "single",
+    label: "What is your weight goal?",
+    sublabel: "This helps your doctor set realistic milestones for your plan.",
+    options: [
+      { label: "Lose 1 – 5 kg",           value: "lose_1_5"   },
+      { label: "Lose 5 – 10 kg",          value: "lose_5_10"  },
+      { label: "Lose 10 – 20 kg",         value: "lose_10_20" },
+      { label: "Lose 20+ kg",             value: "lose_20_plus" },
+      { label: "Maintain my weight",      value: "maintain"   },
+    ],
+  },
+  {
     id: "weight_history",
     type: "single",
     label: "How long have you been trying to reach your goal weight?",
@@ -282,9 +295,9 @@ const QUESTIONS: Question[] = [
   {
     id: "name",
     type: "input",
-    label: "What should we call you?",
+    label: "What is your full name?",
     sublabel: "Your doctor will use this to personalize your plan.",
-    placeholder: "Your first name",
+    placeholder: "Your full name",
   },
   {
     id: "email",

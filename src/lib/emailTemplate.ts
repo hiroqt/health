@@ -175,7 +175,7 @@ export function buildOrderEmailHtml(data: OrderEmailData): string {
           <p style="margin: 0 0 14px 0; font-size: 12.5px; color: #555555;">
             Click the button below to direct to the official Lalamove form.
           </p>
-          <a href="https://delivery.lalamove.com/forms/PH7c9ea77fa46d4dea8e8f35c85c0bbf4a" target="_blank" style="display: inline-block; background-color: #FF5A5F; color: #FFFFFF; font-size: 13px; font-weight: 700; text-decoration: none; padding: 12px 28px; border-radius: 50px; box-shadow: 0 4px 12px rgba(255, 90, 95, 0.25);">
+          <a href="https://delivery.lalamove.com/forms/PHd06524b9e60b45d0910a314e5905dfe7" target="_blank" style="display: inline-block; background-color: #FF5A5F; color: #FFFFFF; font-size: 13px; font-weight: 700; text-decoration: none; padding: 12px 28px; border-radius: 50px; box-shadow: 0 4px 12px rgba(255, 90, 95, 0.25);">
             Open Lalamove Delivery Form &rarr;
           </a>
         </div>
@@ -207,7 +207,7 @@ export function buildOrderEmailHtml(data: OrderEmailData): string {
       <!-- Bottom Footer -->
       <div style="background-color: #FFF0F0; border-top: 1px solid #FFE8EA; padding: 20px 30px; text-align: center; font-size: 11.5px; color: #7A5555; line-height: 1.6;">
         <strong>by tearsize</strong> · Modern Online Healthcare & Longevity Protocols<br>
-        Email: <a href="mailto:tearsize@gmail.com" style="color: #FF5A5F; text-decoration: none;">tearsize@gmail.com</a> | Phone: <a href="tel:+639613236199" style="color: #FF5A5F; text-decoration: none;">+63 961 323 6199</a><br>
+        Email: <a href="mailto:tearsize@gmail.com" style="color: #FF5A5F; text-decoration: none;">tearsize@gmail.com</a> | Phone: <a href="tel:+639603236199" style="color: #FF5A5F; text-decoration: none;">+63 960 323 6199</a><br>
         Available Nationwide · Discreet Cold-Chain Delivery
       </div>
 

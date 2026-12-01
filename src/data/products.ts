@@ -226,7 +226,7 @@ export const PRODUCTS: Product[] = [
       {
         id: "tesa-10",
         dosage: "10mg",
-        price: 5000,
+        price: 6000,
         duration: "1 month of use",
         shortDesc: "Targeted GHRH analogue for visceral fat",
       },
@@ -286,9 +286,9 @@ export const PRODUCTS: Product[] = [
       { title: "Mitochondrial ATP Energy", description: "Optimizes mitochondrial ATP production for sustained daily vitality and anti-aging support." }
     ],
     dosing: {
-      dosage: "10mg or 40mg vial",
+      dosage: "40mg vial",
       frequency: "Twice a week (SubQ)",
-      duration: "10mg vial: 10 weeks | 40mg vial: 2 months of use",
+      duration: "40mg vial: 2 months of use",
       route: "Subcutaneous (fatty areas of abdomen, arms, or thighs)",
     },
     tips: [
@@ -299,13 +299,6 @@ export const PRODUCTS: Product[] = [
     ],
     inclusions: STANDARD_INCLUSIONS,
     variants: [
-      {
-        id: "mots-10",
-        dosage: "10mg",
-        price: 3000,
-        duration: "10 weeks of use",
-        shortDesc: "Mitochondrial metabolic flexibility & ATP energy",
-      },
       {
         id: "mots-40",
         dosage: "40mg",

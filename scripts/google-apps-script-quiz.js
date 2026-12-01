@@ -137,7 +137,7 @@ function handleQuizRecord(data) {
     "Progress",
     "Started At",
     "Last Updated",
-    "First Name",
+    "Full Name",
     "Email Address",
     "Primary Goal",
     "Biological Sex / Gender",
@@ -145,7 +145,8 @@ function handleQuizRecord(data) {
     "Goal Weight Duration",
     "Diagnosed Conditions",
     "Previous Treatments",
-    "Email Alert"
+    "Email Alert",
+    "Weight Goal"
   ];
 
   // Clean up any legacy JSON column if present
@@ -180,6 +181,16 @@ function handleQuizRecord(data) {
     SpreadsheetApp.flush();
   }
 
+  // Add Weight Goal header to column 15 if missing
+  if (sheet.getLastRow() > 0 && String(sheet.getRange(1, 15).getValue()).trim() === "") {
+    sheet.getRange(1, 15).setValue("Weight Goal")
+      .setFontWeight("bold")
+      .setBackground("#2E1010")
+      .setFontColor("#FFFFFF")
+      .setHorizontalAlignment("center");
+    SpreadsheetApp.flush();
+  }
+
   var sessionId = data.sessionId || ("QZ-" + Utilities.formatDate(new Date(), "Asia/Manila", "yyyyMMdd-HHmmss"));
   var nowFormatted = Utilities.formatDate(new Date(), "Asia/Manila", "yyyy-MM-dd HH:mm:ss");
   
@@ -203,6 +214,7 @@ function handleQuizRecord(data) {
   var goal = String(formatted.goal || raw.goal || "").trim();
   var gender = String(formatted.gender || raw.gender || "").trim();
   var age = String(formatted.age || raw.age || "").trim();
+  var weightGoal = String(formatted.weightGoal || raw.weight_goal || "").trim();
   var weightHistory = String(formatted.weightHistory || raw.weight_history || "").trim();
   var conditions = String(formatted.conditions || (Array.isArray(raw.conditions) ? raw.conditions.join(", ") : (raw.conditions || ""))).trim();
   var previousTreatments = String(formatted.previousTreatments || (Array.isArray(raw.previous_treatments) ? raw.previous_treatments.join(", ") : (raw.previous_treatments || ""))).trim();
@@ -240,7 +252,8 @@ function handleQuizRecord(data) {
     weightHistory,
     conditions,
     previousTreatments,
-    emailAlertStatus
+    emailAlertStatus,
+    weightGoal
   ];
 
   if (existingRow > 0) {
@@ -356,6 +369,7 @@ function generateAdminQuizEmailHtml(rowData, headers, sheetUrl) {
   var weightHistory = rowData[10] || "Not provided";
   var conditions = rowData[11] || "None declared";
   var previousTreatments = rowData[12] || "None";
+  var weightGoal = rowData[14] || "Not provided";
 
   var items = [
     { label: "Patient Name", value: firstName, highlight: true },
@@ -363,6 +377,7 @@ function generateAdminQuizEmailHtml(rowData, headers, sheetUrl) {
     { label: "Primary Health Goal", value: goal },
     { label: "Biological Sex / Gender", value: gender },
     { label: "Age Group", value: age },
+    { label: "Weight Goal", value: weightGoal },
     { label: "Weight Goal Duration", value: weightHistory },
     { label: "Diagnosed Conditions", value: conditions },
     { label: "Previous Treatments Tried", value: previousTreatments },

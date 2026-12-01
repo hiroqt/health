@@ -24,6 +24,14 @@ const AGE_MAP: Record<string, string> = {
   "55_plus": "55+",
 };
 
+const WEIGHT_GOAL_MAP: Record<string, string> = {
+  lose_1_5: "Lose 1 – 5 kg",
+  lose_5_10: "Lose 5 – 10 kg",
+  lose_10_20: "Lose 10 – 20 kg",
+  lose_20_plus: "Lose 20+ kg",
+  maintain: "Maintain my weight",
+};
+
 const WEIGHT_MAP: Record<string, string> = {
   lt_6mo: "Less than 6 months",
   "6mo_1yr": "6 months – 1 year",
@@ -116,7 +124,7 @@ export async function POST(req: NextRequest) {
       sessionId,
       status = "In Progress",
       step = 1,
-      totalSteps = 8,
+      totalSteps = 9,
       startedAt,
       answers = {},
     } = body;
@@ -133,6 +141,7 @@ export async function POST(req: NextRequest) {
       goal: formatSingleValue(answers.goal, GOAL_MAP),
       gender: formatSingleValue(answers.gender, GENDER_MAP),
       age: formatSingleValue(answers.age, AGE_MAP),
+      weightGoal: formatSingleValue(answers.weight_goal, WEIGHT_GOAL_MAP),
       weightHistory: formatSingleValue(answers.weight_history, WEIGHT_MAP),
       conditions: formatMultipleValues(answers.conditions, CONDITION_MAP),
       previousTreatments: formatMultipleValues(answers.previous_treatments, TREATMENT_MAP),

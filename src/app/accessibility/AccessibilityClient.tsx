@@ -247,7 +247,7 @@ export default function AccessibilityClient() {
                         tearsize@gmail.com
                       </a>
                       <span>•</span>
-                      <span>+63 961 323 6199</span>
+                      <span>+63 960 323 6199</span>
                     </div>
                   </div>
                   <a

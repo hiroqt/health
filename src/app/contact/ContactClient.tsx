@@ -64,7 +64,7 @@ const FAQS = [
   },
   {
     q: "What is the quickest way to reach the team?",
-    a: "For immediate assistance, message us on Facebook Messenger or WhatsApp hotline (+63 961 323 6199). You can also submit the inquiry form below.",
+    a: "For immediate assistance, message us on Facebook Messenger or WhatsApp hotline (+63 960 323 6199). You can also submit the inquiry form below.",
   },
 ];
 
@@ -238,7 +238,7 @@ export default function ContactClient() {
                     </div>
                   </div>
                   <button
-                    onClick={() => handleCopy("+639613236199", "phone")}
+                    onClick={() => handleCopy("+639603236199", "phone")}
                     className="p-2 rounded-lg bg-white border border-[#FFE8EA] hover:bg-[#FFE8EA] text-[#6E6E6E] hover:text-[#FF5A5F] transition-colors text-[12px] font-medium flex items-center gap-1 cursor-pointer"
                     title="Copy phone number"
                     aria-label="Copy phone number"
@@ -250,10 +250,10 @@ export default function ContactClient() {
 
                 <div className="mt-3 py-2 px-3.5 rounded-xl bg-white border border-[#FFE8EA] flex items-center justify-between">
                   <span className="font-mono font-semibold text-[16px] text-[#0F0F0F]">
-                    +63 961 323 6199
+                    +63 960 323 6199
                   </span>
                   <a
-                    href="tel:+639613236199"
+                    href="tel:+639603236199"
                     className="text-[13px] font-bold text-[#FF5A5F] hover:text-[#E04A4F] flex items-center gap-1"
                   >
                     Call Now <PiArrowRight size={14} />
@@ -262,14 +262,14 @@ export default function ContactClient() {
 
                 <div className="grid grid-cols-2 gap-2 mt-3 pt-3 border-t border-[#FFE8EA]/60">
                   <a
-                    href="tel:+639613236199"
+                    href="tel:+639603236199"
                     className="flex flex-col items-center justify-center p-2.5 rounded-xl bg-white border border-[#FFE8EA] hover:border-[#FF5A5F] transition-colors text-center group"
                   >
                     <span className="text-[12px] font-semibold text-[#0F0F0F] group-hover:text-[#FF5A5F]">Voice Call</span>
                     <span className="text-[10px] text-[#6E6E6E]">Direct Line</span>
                   </a>
                   <a
-                    href="whatsapp://send?phone=639613236199"
+                    href="whatsapp://send?phone=639603236199"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex flex-col items-center justify-center p-2.5 rounded-xl bg-white border border-[#FFE8EA] hover:border-[#25D366] transition-colors text-center group"
@@ -489,7 +489,7 @@ export default function ContactClient() {
                             Messenger Chat
                           </a>
                           <a
-                            href="whatsapp://send?phone=639613236199"
+                            href="whatsapp://send?phone=639603236199"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#25D366] text-white text-[13px] font-semibold hover:bg-[#20BA5A] transition-colors"

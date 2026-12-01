@@ -48,7 +48,7 @@ export const DELIVERY_OPTIONS = [
     id: "lalamove",
     title: "Lalamove Express Delivery",
     name: "Lalamove",
-    link: "https://delivery.lalamove.com/forms/PH7c9ea77fa46d4dea8e8f35c85c0bbf4a",
+    link: "https://delivery.lalamove.com/forms/PHd06524b9e60b45d0910a314e5905dfe7",
     badge: "Same-Day Dispatch",
     description: "Door-to-door express courier with cold-chain packaging. Delivery fee is shouldered by the client upon rider drop-off.",
     feeText: "Client shoulders fee",
@@ -509,7 +509,7 @@ export function OrderIntakeForm({
               </div>
 
               <a
-                href="https://delivery.lalamove.com/forms/PH7c9ea77fa46d4dea8e8f35c85c0bbf4a"
+                href="https://delivery.lalamove.com/forms/PHd06524b9e60b45d0910a314e5905dfe7"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#FF5A5F] hover:bg-[#E04A4F] text-white text-[13px] font-bold transition-all shadow-sm shrink-0"
@@ -1030,7 +1030,7 @@ export function OrderIntakeForm({
                     </div>
 
                     <a
-                      href="https://delivery.lalamove.com/forms/PH7c9ea77fa46d4dea8e8f35c85c0bbf4a"
+                      href="https://delivery.lalamove.com/forms/PHd06524b9e60b45d0910a314e5905dfe7"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="group block rounded-[22px] p-5 border border-[#FF5A5F] bg-[#FFF8F7] hover:bg-[#FFF2F2] ring-2 ring-[#FF5A5F]/15 shadow-sm transition-all hover:shadow-md cursor-pointer"
@@ -1053,7 +1053,7 @@ export function OrderIntakeForm({
                               Door-to-door express courier. Delivery fee is shouldered by the client upon rider drop-off.
                             </p>
                             <div className="flex items-center gap-1.5 text-[12px] font-bold text-[#FF5A5F] mt-2 group-hover:underline break-all">
-                              <span>delivery.lalamove.com/forms/PH7c9ea77fa46d4dea8e8f35c85c0bbf4a</span>
+                              <span>delivery.lalamove.com/forms/PHd06524b9e60b45d0910a314e5905dfe7</span>
                               <PiArrowSquareOutBold size={14} className="shrink-0" />
                             </div>
                           </div>
