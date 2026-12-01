@@ -278,7 +278,7 @@ export const PRODUCTS: Product[] = [
     category: "Peptide Therapy",
     shortDescription: "Mitochondrial-derived peptide for energy production and metabolic flexibility.",
     about: "MOTS-c is a 16-amino acid mitochondrial-derived peptide (MDP) that directly regulates cellular metabolism and energy homeostasis. Often described as an exercise mimetic, MOTS-c activates the AMPK signaling pathway, stimulates glucose uptake in skeletal muscle, enhances fatty acid oxidation, and supports mitochondrial biogenesis and longevity.",
-    coverImage: "/MOTS-C/Mots-C benefits (10mg).png",
+    coverImage: "/MOTS-C/Mots-C benefits (40mg).png",
     benefits: [
       { title: "Metabolic Boost & Fat Burn", description: "Enhances fat burning and improves cellular metabolic flexibility." },
       { title: "Exercise Mimetic & Endurance", description: "Provides cellular energy benefits, boosting athletic performance and muscle preservation." },
