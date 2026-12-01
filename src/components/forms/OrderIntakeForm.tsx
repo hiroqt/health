@@ -61,9 +61,9 @@ export const DELIVERY_OPTIONS = [
     name: "J&T Express",
     link: "https://www.jtexpress.ph/trajectoryQuery",
     badge: "Nationwide / Provincial",
-    description: "Nationwide parcel delivery with insulated thermal packaging and cooling ice packs. Tracking number provided upon dispatch.",
-    feeText: "Client shoulders fee",
-    free: false,
+    description: "FREE nationwide parcel delivery with insulated thermal packaging and cooling ice packs. Tracking number provided upon dispatch.",
+    feeText: "FREE Shipping",
+    free: true,
     icon: <PiPackage size={22} className="text-[#FF5A5F]" />,
   },
 ];
@@ -529,7 +529,7 @@ export function OrderIntakeForm({
                     Your order will be dispatched nationwide via J&T Express.
                   </h4>
                   <p className="text-[12.5px] text-[#555] mt-0.5">
-                    Shipped with cold-chain thermal packaging. A tracking number will be sent via SMS once dispatched.
+                    FREE shipping with cold-chain thermal packaging. A tracking number will be sent via SMS once dispatched.
                   </p>
                 </div>
               </div>
@@ -1102,7 +1102,7 @@ export function OrderIntakeForm({
                             </span>
                           </div>
                           <p className="text-[13px] text-[#555] mt-1 leading-relaxed">
-                            Full nationwide door-to-door coverage. Courier delivery fee is shouldered by the client upon parcel delivery.
+                            Full nationwide door-to-door coverage with FREE shipping — no courier fee upon parcel delivery.
                           </p>
                           <a
                             href="https://www.jtexpress.ph/trajectoryQuery"
@@ -1120,8 +1120,8 @@ export function OrderIntakeForm({
                         <span className="px-3 py-1.5 rounded-full bg-[#EBF9F1] text-[#1E7E4B] text-[12px] font-bold border border-[#BDEBD0]">
                           Nationwide Coverage
                         </span>
-                        <span className="text-[11px] text-[#888] font-medium">
-                          Client shoulders fee
+                        <span className="text-[11px] text-[#2E7D32] font-bold">
+                          FREE Shipping
                         </span>
                       </div>
                     </div>
